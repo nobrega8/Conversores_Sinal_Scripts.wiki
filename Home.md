@@ -34,7 +34,7 @@ Desenvolvida para funcionar no **TI-Nspire CX II-T CAS**, mas compatível com qu
 > ./calculadoras/<marca>/<modelo>
 > ```
 
-> 📦 Se a tua calculadora suportar código pré-compilado, os **binaries* encontram-se na secção [Releases](../../releases).
+> 📦 Se a tua calculadora suportar código pré-compilado, os **binaries* encontram-se na secção [Releases](../../../releases).
 
 ---
 
